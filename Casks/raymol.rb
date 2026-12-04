@@ -1,6 +1,6 @@
 cask "raymol" do
-  version "1.14.0"
-  sha256 "e035c0bbc6b139ff2a9c6df204a9de3c51c4a4c74f4dbe2b870a8de9dee665ce"
+  version "1.14.2"
+  sha256 "2dc2af122dbd100d849164217a707e6d3b9b461b91b96d4d44dfd31870b48726"
 
   url "https://github.com/javierbq/RayMol/releases/download/v#{version}/RayMol-#{version}.dmg"
   name "RayMol"
